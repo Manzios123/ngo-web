@@ -1,0 +1,8 @@
+{
+  "news": {
+    "title": "News",
+    "noNews": "No news articles found",
+    "readMore": "Read more",
+    "error": "Failed to load news"
+  }
+}

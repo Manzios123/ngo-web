@@ -1,0 +1,8 @@
+{
+  "news": {
+    "title": "Actualités",
+    "noNews": "Aucun article d'actualité trouvé",
+    "readMore": "Lire la suite",
+    "error": "Échec du chargement des actualités"
+  }
+}
